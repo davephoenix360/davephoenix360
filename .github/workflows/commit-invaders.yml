@@ -1,28 +1,55 @@
 name: Generate Commit Invaders
 
-# Generates an animated SVG space-invaders game from your contribution
-# graph and commits the SVGs to the `output` branch. The README on
-# `main` references those SVGs via raw.githubusercontent.com so the
-# game appears in the profile README.
+# Generates the two images the profile README shows and publishes them to
+# the `output` branch:
+#   - commit-invaders-dark.svg: space invaders played on the contribution graph
+#   - high-scores.svg: the stat card drawn by .github/scripts/high_scores.py
+#
+# On any branch other than `main` this only checks that the stat card can be
+# generated. Nothing is published.
 
 on:
   schedule:
-    # Daily at 00:00 UTC. Updates the SVG so the wave reflects the
-    # last 365 days of contributions.
+    # Daily at 00:00 UTC, so both images reflect the last 365 days.
     - cron: '0 0 * * *'
   workflow_dispatch: # Manual trigger from the Actions tab
+  push:
+    paths:
+      - '.github/workflows/commit-invaders.yml'
+      - '.github/scripts/**'
 
 permissions:
   contents: write # Needed to commit the generated SVGs to `output` branch
 
+concurrency:
+  group: commit-invaders-${{ github.ref }}
+
 jobs:
   generate:
     runs-on: ubuntu-latest
+    env:
+      CARD: /tmp/high-scores.svg
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # Runs before the game: the game step replaces the whole `output`
+      # branch and leaves the workspace checked out on it.
+      - name: Draw high scores
+        id: card
+        continue-on-error: ${{ github.ref == 'refs/heads/main' }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/high_scores.py "$CARD" davephoenix360 DIEPREYECD
+
+      - name: Reuse the published card if drawing failed
+        if: github.ref == 'refs/heads/main' && steps.card.outcome == 'failure'
+        run: |
+          git fetch --depth=1 origin output
+          git show FETCH_HEAD:high-scores.svg > "$CARD" || rm -f "$CARD"
+
       - name: Generate Commit Invaders SVG
+        if: github.ref == 'refs/heads/main'
         uses: Goblinlordx/commit-invaders@v1
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
@@ -31,3 +58,16 @@ jobs:
           # for a profile README. The wave + invader + laser
           # animation is the headline.
           no_scoreboard: true
+
+      - name: Publish high scores next to the game
+        if: github.ref == 'refs/heads/main'
+        run: |
+          test -s "$CARD" || { echo "::error::No high-scores card to publish"; exit 1; }
+          git fetch --depth=1 origin output
+          git checkout --force --detach FETCH_HEAD
+          cp "$CARD" high-scores.svg
+          git add high-scores.svg
+          git -c user.name='github-actions[bot]' \
+              -c user.email='github-actions[bot]@users.noreply.github.com' \
+              commit -m 'chore: update high-scores card'
+          git push origin HEAD:refs/heads/output
