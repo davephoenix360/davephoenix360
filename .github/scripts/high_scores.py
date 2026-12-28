@@ -32,6 +32,7 @@ query($login: String!) {
 
 SEGMENTS = 20
 TOP_LANGUAGES = 5
+MARKUP = {"HTML", "CSS"}
 
 
 def fetch_user(login, token):
@@ -63,7 +64,7 @@ def summarize(users):
                     active_days.add(day["date"])
         for repo in user["repositories"]["nodes"]:
             language = repo["primaryLanguage"]
-            if language:
+            if language and language["name"] not in MARKUP:
                 languages[language["name"]] += 1
                 colors[language["name"]] = language["color"] or "#8b949e"
     # Ties are broken by name so the card doesn't reshuffle between runs.
@@ -105,7 +106,7 @@ def render(stats):
         out.append(f'<text class="n" x="{x}" y="54" text-anchor="middle" fill="{color}">{value:,}</text>')
         out.append(f'<text class="l" x="{x}" y="76" text-anchor="middle">{name}</text>')
     out.append(f'<path d="M20 98H{width - 20}" stroke="#30363d" stroke-dasharray="4 4"/>')
-    out.append('<text class="l" x="20" y="122">MAIN LANGUAGE, BY REPO</text>')
+    out.append('<text class="l" x="20" y="122">MAIN PROGRAMMING LANGUAGE, BY REPO</text>')
     most = languages[0][1] if languages else 1
     for line, (name, count, color) in enumerate(languages):
         y = bars_top + line * row
