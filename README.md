@@ -41,7 +41,7 @@ Final-year Software Engineering @ University of Alberta · **open to full-time r
 
 ### ▶ CAMPAIGN LOG
 
-- **Dayforce** · Software Engineer Intern, DevOps / Backend · *May 2026 – now*<br />ASP.NET Core API and React client for database backfills and restores. Raised client test coverage from 23% to 46% in one PR.
+- **Dayforce** · Software Engineer Intern, DevOps / Backend · *May – December 2026*<br />ASP.NET Core API and React client for database backfills and restores. Raised client test coverage from 23% to 46% in one PR.
 - **GoodMorning.com** · Software Developer Intern, Backend / DevOps · *Jan – Aug 2025*<br />Cut a worst-case product query from 1010 ms to 400 ms, and built a checker that reports live-to-dev schema drift to Slack.
 - **BESA @ UAlberta** · VP Academics · *May 2026 – now*<br />Study groups, exam prep and workshops for Black engineering students.
 
