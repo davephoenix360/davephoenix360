@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 276" width="720" height="276" role="img" aria-label="contributions: 600; active days: 80; pull requests: 20; public repos: 46; Python: 8 repos; TypeScript: 6 repos; C: 5 repos; JavaScript: 4 repos; C++: 3 repos">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.n{font-size:34px;font-weight:700}.l{font-size:11px;fill:#9da7b3;letter-spacing:1px}.b{font-size:13px;fill:#e6edf3}.s{animation:on .01s both}@keyframes on{from{opacity:.12}to{opacity:1}}@media(prefers-reduced-motion:reduce){.s{animation:none}}</style>
+<rect width="720" height="276" rx="6" fill="#0d1117"/>
+<text class="n" x="90" y="54" text-anchor="middle" fill="#39ff14">600</text>
+<text class="l" x="90" y="76" text-anchor="middle">CONTRIBUTIONS</text>
+<text class="n" x="270" y="54" text-anchor="middle" fill="#ffcc00">80</text>
+<text class="l" x="270" y="76" text-anchor="middle">ACTIVE DAYS</text>
+<text class="n" x="450" y="54" text-anchor="middle" fill="#00ffff">20</text>
+<text class="l" x="450" y="76" text-anchor="middle">PULL REQUESTS</text>
+<text class="n" x="630" y="54" text-anchor="middle" fill="#ff6ac1">46</text>
+<text class="l" x="630" y="76" text-anchor="middle">PUBLIC REPOS</text>
+<path d="M20 98H700" stroke="#30363d" stroke-dasharray="4 4"/>
+<text class="l" x="20" y="122">MAIN PROGRAMMING LANGUAGE, BY REPO</text>
+<text class="b" x="20" y="154">Python</text>
+<rect class="s" x="170" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:0.30s"/>
+<rect class="s" x="194" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:0.35s"/>
+<rect class="s" x="218" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:0.40s"/>
+<rect class="s" x="242" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:0.45s"/>
+<rect class="s" x="266" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:0.50s"/>
+<rect class="s" x="290" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:0.55s"/>
+<rect class="s" x="314" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:0.60s"/>
+<rect class="s" x="338" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:0.65s"/>
+<rect class="s" x="362" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:0.70s"/>
+<rect class="s" x="386" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:0.75s"/>
+<rect class="s" x="410" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:0.80s"/>
+<rect class="s" x="434" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:0.85s"/>
+<rect class="s" x="458" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:0.90s"/>
+<rect class="s" x="482" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:0.95s"/>
+<rect class="s" x="506" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:1.00s"/>
+<rect class="s" x="530" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:1.05s"/>
+<rect class="s" x="554" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:1.10s"/>
+<rect class="s" x="578" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:1.15s"/>
+<rect class="s" x="602" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:1.20s"/>
+<rect class="s" x="626" y="142" width="20" height="14" fill="#3572A5" style="animation-delay:1.25s"/>
+<text class="b" x="700" y="154" text-anchor="end">8</text>
+<text class="b" x="20" y="178">TypeScript</text>
+<rect class="s" x="170" y="166" width="20" height="14" fill="#3178c6" style="animation-delay:0.45s"/>
+<rect class="s" x="194" y="166" width="20" height="14" fill="#3178c6" style="animation-delay:0.50s"/>
+<rect class="s" x="218" y="166" width="20" height="14" fill="#3178c6" style="animation-delay:0.55s"/>
+<rect class="s" x="242" y="166" width="20" height="14" fill="#3178c6" style="animation-delay:0.60s"/>
+<rect class="s" x="266" y="166" width="20" height="14" fill="#3178c6" style="animation-delay:0.65s"/>
+<rect class="s" x="290" y="166" width="20" height="14" fill="#3178c6" style="animation-delay:0.70s"/>
+<rect class="s" x="314" y="166" width="20" height="14" fill="#3178c6" style="animation-delay:0.75s"/>
+<rect class="s" x="338" y="166" width="20" height="14" fill="#3178c6" style="animation-delay:0.80s"/>
+<rect class="s" x="362" y="166" width="20" height="14" fill="#3178c6" style="animation-delay:0.85s"/>
+<rect class="s" x="386" y="166" width="20" height="14" fill="#3178c6" style="animation-delay:0.90s"/>
+<rect class="s" x="410" y="166" width="20" height="14" fill="#3178c6" style="animation-delay:0.95s"/>
+<rect class="s" x="434" y="166" width="20" height="14" fill="#3178c6" style="animation-delay:1.00s"/>
+<rect class="s" x="458" y="166" width="20" height="14" fill="#3178c6" style="animation-delay:1.05s"/>
+<rect class="s" x="482" y="166" width="20" height="14" fill="#3178c6" style="animation-delay:1.10s"/>
+<rect class="s" x="506" y="166" width="20" height="14" fill="#3178c6" style="animation-delay:1.15s"/>
+<rect x="530" y="166" width="20" height="14" fill="#161b22"/>
+<rect x="554" y="166" width="20" height="14" fill="#161b22"/>
+<rect x="578" y="166" width="20" height="14" fill="#161b22"/>
+<rect x="602" y="166" width="20" height="14" fill="#161b22"/>
+<rect x="626" y="166" width="20" height="14" fill="#161b22"/>
+<text class="b" x="700" y="178" text-anchor="end">6</text>
+<text class="b" x="20" y="202">C</text>
+<rect class="s" x="170" y="190" width="20" height="14" fill="#555555" style="animation-delay:0.60s"/>
+<rect class="s" x="194" y="190" width="20" height="14" fill="#555555" style="animation-delay:0.65s"/>
+<rect class="s" x="218" y="190" width="20" height="14" fill="#555555" style="animation-delay:0.70s"/>
+<rect class="s" x="242" y="190" width="20" height="14" fill="#555555" style="animation-delay:0.75s"/>
+<rect class="s" x="266" y="190" width="20" height="14" fill="#555555" style="animation-delay:0.80s"/>
+<rect class="s" x="290" y="190" width="20" height="14" fill="#555555" style="animation-delay:0.85s"/>
+<rect class="s" x="314" y="190" width="20" height="14" fill="#555555" style="animation-delay:0.90s"/>
+<rect class="s" x="338" y="190" width="20" height="14" fill="#555555" style="animation-delay:0.95s"/>
+<rect class="s" x="362" y="190" width="20" height="14" fill="#555555" style="animation-delay:1.00s"/>
+<rect class="s" x="386" y="190" width="20" height="14" fill="#555555" style="animation-delay:1.05s"/>
+<rect class="s" x="410" y="190" width="20" height="14" fill="#555555" style="animation-delay:1.10s"/>
+<rect class="s" x="434" y="190" width="20" height="14" fill="#555555" style="animation-delay:1.15s"/>
+<rect x="458" y="190" width="20" height="14" fill="#161b22"/>
+<rect x="482" y="190" width="20" height="14" fill="#161b22"/>
+<rect x="506" y="190" width="20" height="14" fill="#161b22"/>
+<rect x="530" y="190" width="20" height="14" fill="#161b22"/>
+<rect x="554" y="190" width="20" height="14" fill="#161b22"/>
+<rect x="578" y="190" width="20" height="14" fill="#161b22"/>
+<rect x="602" y="190" width="20" height="14" fill="#161b22"/>
+<rect x="626" y="190" width="20" height="14" fill="#161b22"/>
+<text class="b" x="700" y="202" text-anchor="end">5</text>
+<text class="b" x="20" y="226">JavaScript</text>
+<rect class="s" x="170" y="214" width="20" height="14" fill="#f1e05a" style="animation-delay:0.75s"/>
+<rect class="s" x="194" y="214" width="20" height="14" fill="#f1e05a" style="animation-delay:0.80s"/>
+<rect class="s" x="218" y="214" width="20" height="14" fill="#f1e05a" style="animation-delay:0.85s"/>
+<rect class="s" x="242" y="214" width="20" height="14" fill="#f1e05a" style="animation-delay:0.90s"/>
+<rect class="s" x="266" y="214" width="20" height="14" fill="#f1e05a" style="animation-delay:0.95s"/>
+<rect class="s" x="290" y="214" width="20" height="14" fill="#f1e05a" style="animation-delay:1.00s"/>
+<rect class="s" x="314" y="214" width="20" height="14" fill="#f1e05a" style="animation-delay:1.05s"/>
+<rect class="s" x="338" y="214" width="20" height="14" fill="#f1e05a" style="animation-delay:1.10s"/>
+<rect class="s" x="362" y="214" width="20" height="14" fill="#f1e05a" style="animation-delay:1.15s"/>
+<rect class="s" x="386" y="214" width="20" height="14" fill="#f1e05a" style="animation-delay:1.20s"/>
+<rect x="410" y="214" width="20" height="14" fill="#161b22"/>
+<rect x="434" y="214" width="20" height="14" fill="#161b22"/>
+<rect x="458" y="214" width="20" height="14" fill="#161b22"/>
+<rect x="482" y="214" width="20" height="14" fill="#161b22"/>
+<rect x="506" y="214" width="20" height="14" fill="#161b22"/>
+<rect x="530" y="214" width="20" height="14" fill="#161b22"/>
+<rect x="554" y="214" width="20" height="14" fill="#161b22"/>
+<rect x="578" y="214" width="20" height="14" fill="#161b22"/>
+<rect x="602" y="214" width="20" height="14" fill="#161b22"/>
+<rect x="626" y="214" width="20" height="14" fill="#161b22"/>
+<text class="b" x="700" y="226" text-anchor="end">4</text>
+<text class="b" x="20" y="250">C++</text>
+<rect class="s" x="170" y="238" width="20" height="14" fill="#f34b7d" style="animation-delay:0.90s"/>
+<rect class="s" x="194" y="238" width="20" height="14" fill="#f34b7d" style="animation-delay:0.95s"/>
+<rect class="s" x="218" y="238" width="20" height="14" fill="#f34b7d" style="animation-delay:1.00s"/>
+<rect class="s" x="242" y="238" width="20" height="14" fill="#f34b7d" style="animation-delay:1.05s"/>
+<rect class="s" x="266" y="238" width="20" height="14" fill="#f34b7d" style="animation-delay:1.10s"/>
+<rect class="s" x="290" y="238" width="20" height="14" fill="#f34b7d" style="animation-delay:1.15s"/>
+<rect class="s" x="314" y="238" width="20" height="14" fill="#f34b7d" style="animation-delay:1.20s"/>
+<rect class="s" x="338" y="238" width="20" height="14" fill="#f34b7d" style="animation-delay:1.25s"/>
+<rect x="362" y="238" width="20" height="14" fill="#161b22"/>
+<rect x="386" y="238" width="20" height="14" fill="#161b22"/>
+<rect x="410" y="238" width="20" height="14" fill="#161b22"/>
+<rect x="434" y="238" width="20" height="14" fill="#161b22"/>
+<rect x="458" y="238" width="20" height="14" fill="#161b22"/>
+<rect x="482" y="238" width="20" height="14" fill="#161b22"/>
+<rect x="506" y="238" width="20" height="14" fill="#161b22"/>
+<rect x="530" y="238" width="20" height="14" fill="#161b22"/>
+<rect x="554" y="238" width="20" height="14" fill="#161b22"/>
+<rect x="578" y="238" width="20" height="14" fill="#161b22"/>
+<rect x="602" y="238" width="20" height="14" fill="#161b22"/>
+<rect x="626" y="238" width="20" height="14" fill="#161b22"/>
+<text class="b" x="700" y="250" text-anchor="end">3</text>
+</svg>
